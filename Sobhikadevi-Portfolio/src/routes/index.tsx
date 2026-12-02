@@ -5,19 +5,60 @@ import moonImg from "@/assets/moon_hd.webp.asset.json";
 import { Braces, CodeXml, Coffee, Github, Linkedin, Mail, Phone } from "lucide-react";
 import resume from "@/assets/Sobhikadevi_Resume.pdf.asset.json";
 
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Sobhikadevi S — Software Developer Portfolio" },
-      { name: "description", content: "Computer Science graduate building software in Python, Java, web and machine learning. Open to entry-level developer roles." },
-      { property: "og:title", content: "Sobhikadevi S — Software Developer" },
-      { property: "og:description", content: "Python, Java, web and ML projects, internships and experience." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
+      {
+        name: "description",
+        content: "Explore Sobhikadevi S's portfolio showcasing technical skills, Python, Java, React, TypeScript, machine learning projects and web development."
+      },
+      {
+        property: "og:title",
+        content: "Sobhikadevi S | Personal Portfolio"
+      },
+      {
+        property: "og:description",
+        content: "Explore my technical skills, projects and web development journey."
+      },
+      {
+        property: "og:type",
+        content: "website"
+      },
+      {
+        property: "og:url",
+        content: "https://portfolio1.sobhikadevi2005.workers.dev/"
+      },
+      {
+        property: "og:image",
+        content: "https://portfolio1.sobhikadevi2005.workers.dev/assets/sobhikadevi_portrait.jpg"
+      },
+      {
+        property: "og:image:alt",
+        content: "Sobhikadevi S - Portfolio"
+      },
+      {
+        name: "twitter:card",
+        content: "summary_large_image"
+      },
+      {
+        name: "twitter:title",
+        content: "Sobhikadevi S | Personal Portfolio"
+      },
+      {
+        name: "twitter:description",
+        content: "Explore my technical skills and projects."
+      },
+      {
+        name: "twitter:image",
+        content: "https://portfolio1.sobhikadevi2005.workers.dev/assets/sobhikadevi_portrait.jpg"
+      }
     ],
   }),
   component: Index,
 });
+
 
 const EMAIL = "sobhikadevisolaikumar125@gmail.com";
 const GITHUB = "https://github.com/Sobhika-hub-code";
